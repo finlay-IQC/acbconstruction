@@ -73,9 +73,9 @@ Confirmed figures (from client onboarding):
 Unconfirmed — use placeholder slots only:
 Project photos — [PLACEHOLDER]
 Testimonials — [PLACEHOLDER]
-Google or Trustpilot review rating and count — [STAR RATING] / [REVIEW COUNT]
+Google reviews — 10+ (confirmed; star rating not yet supplied)
 Specific project examples with outcomes — [PLACEHOLDER]
-Years in business — [YEARS IN BUSINESS]
+Years in business — 12 (confirmed)
 Number of completed projects — [PROJECTS COMPLETED]
 
 IMPORTANT: Only use the confirmed figures listed above. Do not invent or imply any awards, accreditations, trust marks, badges, reviews, ratings, years in business, or project counts. If proof assets are missing at build time, use clearly-labelled image placeholder blocks (minimum 400px tall) and placeholder slots for unconfirmed figures. Because confirmed proof is currently thin, the page must lean on project photography (placeholders for now), the client's stated differentiators (quality and communication), and transparent pricing.
