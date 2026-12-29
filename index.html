@@ -283,7 +283,9 @@ var ADS={
  loft:['Your loft is wasted on boxes.','Turn it into a real room.','A bedroom, a home office or a family room. One team turns up, keeps you updated and finishes the job.'],
  finish:['Stop chasing your builder.','Get one who finishes the job.','Lofts, extensions and full refurbs. We keep you updated and check every last snag before we leave.'],
  layout:['Stop living around your layout.','Open the house up.','We open up the kitchen, dining and living space. One team turns up, keeps you updated and finishes the job.']};
-var A=ADS[(q.get('ad')||'').toLowerCase()];if(A){$('h1a').textContent=A[0];$('h1b').textContent=A[1];$('hook').textContent=A[2]}
+/* Meta sends the ad name in utm_content, e.g. "ACB | VIDEO | Video 2". ?ad= is the fallback. No match keeps the default headline. */
+var VID={1:'space',2:'loft',3:'finish',4:'layout'},vm=/\bvideo[\s_-]*([1-4])(?!\d)/i.exec(q.get('utm_content')||'');
+var A=(vm&&ADS[VID[vm[1]]])||ADS[(q.get('ad')||'').toLowerCase()];if(A){$('h1a').textContent=A[0];$('h1b').textContent=A[1];$('hook').textContent=A[2]}
 })();
 </script>
  <!-- The survey loads once, here. Every button opens this same card as a pop-up, so answers are never lost. -->
